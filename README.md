@@ -1,38 +1,39 @@
-
 <div align="center">
-    <a href="https://frappe.io/erpnext">
-	<img src="./erpnext/public/images/v16/erpnext.svg" alt="ERPNext Logo" height="80px" width="80px"/>
+    <a href="https://github.com/mohammedabdullah1807/flex-erp">
+	<img src="./erpnext/public/images/v16/erpnext.svg" alt="Flex ERP Logo" height="80px" width="80px"/>
     </a>
-    <h2>ERPNext</h2>
+    <h2>Flex ERP</h2>
     <div align="center">
         <p>Powerful, Intuitive and Open-Source ERP</p>
     </div>
 
-[![Learn on Frappe School](https://img.shields.io/badge/Frappe%20School-Learn%20ERPNext-blue?style=flat-square)](https://frappe.school)<br><br>
+[![Learn on Frappe School](https://img.shields.io/badge/Frappe%20School-Learn%20Flex%20ERP-blue?style=flat-square)](https://frappe.school)<br><br>
 [![CI](https://github.com/frappe/erpnext/actions/workflows/server-tests-mariadb.yml/badge.svg?event=schedule)](https://github.com/frappe/erpnext/actions/workflows/server-tests-mariadb.yml)
 [![docker pulls](https://img.shields.io/docker/pulls/frappe/erpnext.svg)](https://hub.docker.com/r/frappe/erpnext)
 
 </div>
 
 <div align="center">
-	<img src="./erpnext/public/images/v16/hero_image.png" alt="ERPNext Hero Image"/>
+	<img src="./erpnext/public/images/v16/hero_image.png" alt="Flex ERP Hero Image"/>
 </div>
 
 <div align="center">
 	<a href="https://erpnext-demo.frappe.cloud/api/method/erpnext_demo.erpnext_demo.auth.login_demo">Live Demo</a>
 	-
-	<a href="https://frappe.io/erpnext">Website</a>
+	<a href="https://github.com/mohammedabdullah1807/flex-erp">Website</a>
 	-
 	<a href="https://docs.frappe.io/erpnext/">Documentation</a>
 </div>
 
-## ERPNext
+> **Note:** Flex ERP is a rebranded fork of [ERPNext](https://github.com/frappe/erpnext), originally developed by Frappe Technologies Pvt. Ltd. The technical Frappe app identifier remains `erpnext` for compatibility.
+
+## Flex ERP
 
 100% Open-Source ERP System to help you run your business.
 
 ### Motivation
 
-Running a business is a complex task - handling invoices, tracking stock, managing personnel, and other daily operations. In a market where software is sold separately to manage each of these tasks, ERPNext does all of the above and more, for free.
+Running a business is a complex task - handling invoices, tracking stock, managing personnel, and other daily operations. In a market where software is sold separately to manage each of these tasks, Flex ERP does all of the above and more, for free.
 
 ### Key Features
 
@@ -106,7 +107,7 @@ Then run:
 ```sh
 docker compose -f pwd.yml up -d
 ```
-Wait for a couple of minutes for ERPNext site to be created or check the `create-site` container logs before opening browser on port `8080`. (username: `Administrator`, password: `admin`)
+Wait for a couple of minutes for Flex ERP site to be created or check the `create-site` container logs before opening browser on port `8080`. (username: `Administrator`, password: `admin`)
 
 See [Frappe Docker](https://github.com/frappe/frappe_docker/blob/main/docs/01-getting-started/03-arm64.md) for ARM based docker setup
 
@@ -116,7 +117,7 @@ See [Frappe Docker](https://github.com/frappe/frappe_docker/blob/main/docs/01-ge
 
 The Easy Way: our install script for bench will install all dependencies (e.g. MariaDB). See https://github.com/frappe/bench for more details.
 
-New passwords will be created for the ERPNext "Administrator" user, the MariaDB root user, and the Frappe user (the script displays the passwords and saves them to ~/frappe_passwords.txt).
+New passwords will be created for the Flex ERP "Administrator" user, the MariaDB root user, and the Frappe user (the script displays the passwords and saves them to ~/frappe_passwords.txt).
 
 
 ### Local
@@ -134,10 +135,10 @@ To setup the repository locally follow the steps mentioned below:
    bench new-site erpnext.localhost
    ```
 
-3. Get the ERPNext app and install it
+3. Get the Flex ERP app and install it
    ```
-   # Get the ERPNext app
-   bench get-app https://github.com/frappe/erpnext
+   # Get the Flex ERP app
+   bench get-app https://github.com/mohammedabdullah1807/flex-erp
 
    # Install the app
    bench --site erpnext.localhost install-app erpnext
@@ -147,17 +148,17 @@ To setup the repository locally follow the steps mentioned below:
 
 ## Learning and Community
 
-1. [Frappe School](https://school.frappe.io) - Learn Frappe Framework and ERPNext from the various courses by the maintainers or from the community.
-2. [Official documentation](https://docs.erpnext.com/) - Extensive documentation for ERPNext.
-3. [Discussion Forum](https://discuss.frappe.io/c/erpnext/6) - Engage with the community of ERPNext users and service providers.
+1. [Frappe School](https://school.frappe.io) - Learn Frappe Framework and Flex ERP from the various courses by the maintainers or from the community.
+2. [Official documentation](https://docs.erpnext.com/) - Extensive documentation for Flex ERP.
+3. [Discussion Forum](https://discuss.frappe.io/c/erpnext/6) - Engage with the community of Flex ERP users and service providers.
 4. [Telegram Group](https://erpnext_public.t.me) - Get instant help from huge community of users.
 
 
 ## Contributing
 
-1. [Issue Guidelines](https://github.com/frappe/erpnext/wiki/Issue-Guidelines)
+1. [Issue Guidelines](https://github.com/mohammedabdullah1807/flex-erp/wiki/Issue-Guidelines)
 2. [Report Security Vulnerabilities](https://erpnext.com/security)
-3. [Pull Request Requirements](https://github.com/frappe/erpnext/wiki/Contribution-Guidelines)
+3. [Pull Request Requirements](https://github.com/mohammedabdullah1807/flex-erp/wiki/Contribution-Guidelines)
 4. [Translations](https://crowdin.com/project/frappe)
 
 
